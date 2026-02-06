@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+    <script src="/javaScript.js"></script>
+</head>
+<body>
+    <h1>Calculator App</h1>
+    <div class="container">
+        <input id="input" class="input" type="text" placeholder="Enter" required />
+        <div class="buttons">
+            
+            <button id="btclear" onclick="clearDisplay()">Clear </button>
+            <button id="btop" onclick="appendOperation('/')" >/ </button>
+            <button id="btop" onclick="appendOperation('*')">* </button>
+            <button id="btop" onclick="appendOperation('-')" > - </button>
+            
+            <button id="bt" onclick="appendNumber(7)" > 7 </button>
+            <button id="bt" onclick="appendNumber(8)" > 8 </button>
+            <button id="bt" onclick="appendNumber(9)" > 9 </button>
+            <button id="btop" onclick="appendOperation('+')"" > + </button>
+            
+            
+            <button id="bt" onclick="appendNumber(4)" > 4 </button>
+            <button id="bt" onclick="appendNumber(5)" > 5 </button>
+            <button id="bt" onclick="appendNumber(6)"> 6 </button>
+            <button id="bteq" onclick="calculate()"> = </button>
+            
+            <button id="bt" onclick="appendNumber(1)" > 1 </button>
+            <button id="bt" onclick="appendNumber(2)" > 2 </button>
+            <button id="bt" onclick="appendNumber(3)" > 3 </button>
+            <button id="bt" onclick="appendNumber(0)" > 0 </button>
+
+        </div>
+    </div>
+    
+</body>
+</html>

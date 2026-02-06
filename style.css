@@ -1,0 +1,20 @@
+.container{
+    text-align: center;
+}
+.buttons {
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 60px); /* 👈 force 4 columns */
+    gap: 10px;
+    justify-content: center;
+}
+button {
+    height: 45px;
+    font-size: 16px;
+}
+.container input{
+    margin-bottom: 20px;
+    height: 20px;
+    width: 250px;
+    column-gap: 3px;
+}
